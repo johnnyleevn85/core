@@ -63,8 +63,8 @@
     "@metamask/utils": "^11.9.0",
     "@types/bn.js": "^5.1.5",
     "@types/uuid": "^8.3.0",
-    "bn.js": "^5.2.1",
-    "uuid": "^8.3.2"
+    "bn.js": "^5.2.3",
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@babel/runtime": "^7.23.9",
